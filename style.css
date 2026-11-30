@@ -1,0 +1,271 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: hsl(0,3%,93%);
+}
+.div1{
+    position: absolute;
+    
+}
+.div2{
+    position: relative;
+}
+.p1{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    position: relative;
+    margin-left: 230px;
+    top: 65px;
+}
+.img1{
+    width: 1920px;
+}
+.hp{
+    color: white;
+    font-weight: lighter;
+    margin-left: 1420px;
+    position: relative;
+    top: 60px;
+
+}
+.s1{
+    margin-left: 20px;
+}
+.div3{
+   
+    position: relative;
+    background-color: white;   
+    justify-content: center;
+    top: 350px;
+    width: 800px;
+    height: 300px;
+    margin: center;
+    display: grid;
+    place-items: center;
+    margin: 0 auto;
+    border: none;
+    border-radius: 10px;
+}
+.logo{
+    position: relative;
+    top: -25px;
+
+}
+
+.ph2{
+    color: hsl(0, 0%, 48%);
+    font-weight: lighter;
+}
+.ph1{
+    color: black;
+    font-weight: bolder;
+
+}
+.btn1{
+    position: relative;
+    left: -150px;
+    margin-top: 40px;
+    width: 200px;
+    height: 45px;
+    font-size: 15px;
+    color: white;
+    font-weight: bold;
+    background-color:hsl(176, 50%, 47%);
+    border: none;
+    border-radius: 20px;
+}
+.b{
+    display: flex;
+    position: relative;
+    top: -30px;
+}
+
+.btn2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    position: relative;
+    left: 80px;
+    width: 200px;
+    height: 45px;
+    border: none;
+    border-radius: 20px;
+    color: hsl(0, 0%, 48%);
+    font-weight: bold;
+    font-size: 15px;
+   
+    
+}
+.log{
+    width: 45px;
+   position: relative;
+   left: -40px;
+}
+.line{
+    width: 1px;
+    height: 100px;    
+    background-color: black;
+    position: absolute;
+    left: 200px;
+    position: relative;
+    top: -80px;
+    
+   
+}
+.div4{  
+    position: absolute;
+    top: 250px;
+    background-color: white;
+    width: 800px;
+    height: 200px;
+    margin-left: 560px;
+    margin-top: 500px;
+    border-radius: 20px;
+    border: none;
+
+}
+.hg{
+    font-weight: bolder;
+}
+.s2{
+    font-size: 15px;
+    color: hsl(0, 0%, 48%);
+    font-weight: lighter;
+}
+.divh{
+    margin-top: 50px;
+    margin-left: 50px;
+    display: flex;
+}
+.hj{
+    margin-left: 80px;
+
+}
+.line1{
+    width: 1px;
+    height: 100px;    
+    background-color: black;
+    position: absolute;
+    left: 200px;
+    position: relative;
+    top: -80px;
+    margin-left: 190px;
+    top: -175px;   
+}
+.hj1{
+    margin-left: 100px;
+}
+.div5{  
+    position: absolute;
+    top: 250px;
+    background-color: white;
+    width: 800px;
+    height: 950px;   
+    border-radius: 20px;
+    border: none;
+
+}
+.jk{
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+.hf{
+    margin-left: 50px;
+    margin-top: 20px;
+    color: hsl(0, 0%, 48%);
+}
+.hf1{
+    margin-left: 50px;
+    margin-top: 20px;
+    color: hsl(0, 0%, 48%);
+}
+.h{
+    margin-left: 20px;
+    margin-top: 50px;
+    font-weight: bolder;
+
+}
+
+.k{
+    color: hsl(176, 50%, 47%);
+    margin-left: 320px;
+}
+.k1{
+    color: hsl(176, 50%, 47%);
+    margin-left: 280px;
+}
+.k2{
+    color: hsl(176, 50%, 47%);
+    margin-left: 240px;
+}
+.divf{
+    border: 1px solid black;
+    width: 600px;
+    margin-left: 45px;
+    height: 200px;
+    margin-top: 30px;
+}
+.gh{
+    margin-left: 20px;
+    color: hsl(0, 0%, 48%);
+}
+.t{
+    display: flex;
+    font-size: 30px;
+    margin-top: 30px;
+    margin-left: 20px;
+    font-weight: bolder;
+}
+.v{
+    font-size: 20px;
+    color: hsl(0, 0%, 48%);
+}
+.btn3{
+    position: relative;
+    margin-left: 450px;
+    top: -40px;
+   
+    width: 130px;
+    height: 40px;
+    font-size: 15px;
+    color: white;
+    font-weight: bold;
+    background-color:hsl(176, 50%, 47%);
+    border: none;
+    border-radius: 20px;
+
+}
+.btn4{
+    position: relative;
+    margin-left: 450px;
+    top: -40px;
+   
+    width: 130px;
+    height: 40px;
+    font-size: 15px;
+    color: white;
+    font-weight: bold;
+    background-color:hsl(0, 0%, 48%);
+    border: none;
+    border-radius: 20px;
+
+}
+.btn5{
+    width: 300px;
+    height: 10px;
+    background-color: hsl(176, 50%, 47%);
+    position: relative;
+    top: 120px;
+    border: none;
+    border-radius: 15px;
+    left: -430px;
+
+}
+
